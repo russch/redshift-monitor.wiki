@@ -16,7 +16,7 @@ Connect to the **redshift-database**, and execute the **create-table.sql** scrip
 
 Note that this script assigns ownership of the sequence and table to a user who will not exist in your RDBMS. Before running the script, plug in a different user. 
 
-## Modify configuration properties of Node code
+## Modify connection properties for your databases
 
 Open **redshift-monitor.zip** and extract redshiftmonitor.js to your desktop. 
 
@@ -31,3 +31,9 @@ Open **redshiftmonitor.js** with a text and/or code editor and modify the follow
 * **Host**: DNS hostname of your instance
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19211790/99b28f28-8d77-11e6-92e4-e7e9de9f460c.png)
+
+Optionally, update either the  **showDebug** or **hourToCollectLAstSevenDaysMetrics** properties:
+
+![](https://cloud.githubusercontent.com/assets/4821360/19211791/99b2e220-8d77-11e6-9346-f4e3faed607c.png)
+
+
