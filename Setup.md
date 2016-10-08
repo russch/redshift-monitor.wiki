@@ -45,4 +45,16 @@ Setting showDebug to true will toggle to a very verbose log which can be useful 
 
 ### hourToCollectLAstSevenDaysMetrics
 
-Some of the queries in “our collection” don’t need and/or shouldn’t be fired every hour. Use hourstoCollectLastSevenDaysMetrics to set the hour (in GMT) which they will. Keep in mind that Lambda uses GMT vs. whatever time zone you happen to live in. If this function is executed at the console in Singapore (GMT + 8) with a hourstoCollectLastSevenDaysMetrics value of 12, the “7 day” queries will fire once during the hour of 8p. In Lambda, the queries will fire during the hour of 4a, local Singapore time. 
+Some of the queries in “our collection” don’t need and/or shouldn’t be fired every hour. Use **hourstoCollectLastSevenDaysMetrics** to set the hour (in GMT) which they will. Keep in mind that Lambda uses GMT vs. whatever time zone you happen to live in. If this function is executed _at the console_ in Singapore (GMT + 8) with a hourstoCollectLastSevenDaysMetrics value of 12, the “7 day” queries will fire once during the hour of 8p. In Lambda, the queries will fire during the hour of 4a, local Singapore time. 
+
+## Create a Lambda Function and Cloud Watch Trigger to Execute it
+
+First, create an IAM role which will allow your function to execute…
+1. Login to the AWS console and  go to IAM service.
+1. In the left-hand navigation list, click Roles. 
+1. Click Create New Role.
+1. Create a role with a Role Name of myLambdaRedshiftRole. Click Next Step.
+1. Click the Select button for AWS Lambda in the AWS Services Roles list.
+1. Scroll and/or Filter down to the AWSLambdaVPCAccessExecutionRole. Select it. 
+1. Click Next Step, and then Create Role. 
+
