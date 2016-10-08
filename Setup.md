@@ -18,4 +18,16 @@ Note that this script assigns ownership of the sequence and table to a user who 
 
 ## Modify configuration properties of Node code
 
+Open **redshift-monitor.zip** and extract redshiftmonitor.js to your desktop. 
 
+![](https://cloud.githubusercontent.com/assets/4821360/19211792/99b690e6-8d77-11e6-8a24-2b663f571b87.png)
+
+Open **redshiftmonitor.js** with a text and/or code editor and modify the following properties for both the Redshift and PostgreSQL connections: 
+
+* **user**: A valid username with permissions to connect to the server and database
+* **database**: The database to connect to. For Redshift, this will be the database which contains tables you wish to check for skew / distribution values. You must include a database name for this value, even if you don’t care about looking at database-specific characteristics. Keep the database property ‘redshift-data’ for pgConfig.
+* password: The password for “user”.  Yeah, in plain text. Sorry. We’ll use AWS’s KMS to encrypt this value in a future build. But not yet.
+* **Port**: The port your instance listens on
+* **Host**: DNS hostname of your instance
+
+![](https://cloud.githubusercontent.com/assets/4821360/19211790/99b28f28-8d77-11e6-92e4-e7e9de9f460c.png)
