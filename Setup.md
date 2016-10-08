@@ -36,4 +36,13 @@ Optionally, update either the  **showDebug** or **hourToCollectLAstSevenDaysMetr
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19211791/99b2e220-8d77-11e6-9346-f4e3faed607c.png)
 
+### showDebug
+By default, redshift-monitor delivers basic information in the CloudWatch logs: 
 
+![](https://cloud.githubusercontent.com/assets/4821360/19211832/a5119480-8d78-11e6-9761-07ca976f5884.png)
+
+Setting showDebug to true will toggle to a very verbose log which can be useful for troubleshooting purposes. 
+
+### hourToCollectLAstSevenDaysMetrics
+
+Some of the queries in “our collection” don’t need and/or shouldn’t be fired every hour. Use hourstoCollectLastSevenDaysMetrics to set the hour (in GMT) which they will. Keep in mind that Lambda uses GMT vs. whatever time zone you happen to live in. If this function is executed at the console in Singapore (GMT + 8) with a hourstoCollectLastSevenDaysMetrics value of 12, the “7 day” queries will fire once during the hour of 8p. In Lambda, the queries will fire during the hour of 4a, local Singapore time. 
