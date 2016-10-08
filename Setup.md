@@ -51,10 +51,10 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 First, create an IAM role which will allow your function to execute…
 1. Login to the AWS console and  go to IAM service.
-1. In the left-hand navigation list, click Roles. 
-1. Click Create New Role.
-1. Create a role with a Role Name of myLambdaRedshiftRole. Click Next Step.
-1. Click the Select button for AWS Lambda in the AWS Services Roles list.
-1. Scroll and/or Filter down to the AWSLambdaVPCAccessExecutionRole. Select it. 
-1. Click Next Step, and then Create Role. 
+In the left-hand navigation list, click Roles. 
+Click Create New Role.
+Create a role with a Role Name of myLambdaRedshiftRole. Click Next Step.
+Click the Select button for AWS Lambda in the AWS Services Roles list.
+Scroll and/or Filter down to the AWSLambdaVPCAccessExecutionRole. Select it. 
+Click Next Step, and then Create Role. 
 
