@@ -84,8 +84,8 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216877/acf9ba32-8e00-11e6-876b-cf7b5137da2f.png)
 
-Click **Next**. 
-In the **Configure Function** screen, fill in the following properties: 
+* Click **Next**. 
+* In the **Configure Function** screen, fill in the following properties: 
 
 **Name**: myRedshiftFunction (or some other pithy descriptor)
 
