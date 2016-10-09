@@ -30,6 +30,8 @@ Open **redshiftmonitor.js** with a text and/or code editor and modify the follow
 * **port**: The port your instance listens on
 * **host**: DNS hostname of your instance
 
+When you are through, update the zip file with your modified *.js
+
 ![](https://cloud.githubusercontent.com/assets/4821360/19211790/99b28f28-8d77-11e6-92e4-e7e9de9f460c.png)
 
 Optionally, update either the  **showDebug** or **hourToCollectLAstSevenDaysMetrics** properties:
