@@ -98,8 +98,10 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216889/4c61ab3e-8e01-11e6-9ec2-8f4178d4995d.png)
 
-* Click the Upload button associated with Function Package and select the redshiftmonitor.zip file you recently modified. 
-* Enter (exactly) redshiftmonitor.myHandler in the Handler text box. 
-* In the Role property, choose Choose an existing role.
-* Under Existing role, select the role you just created (myLamdaRedshiftRole). 
+* Click the **Upload **button associated with Function Package and select the **redshiftmonitor.zip** file you recently modified. 
+* Enter (exactly) **redshiftmonitor.myHandler** in the **Handler **text box. 
+* In the **Role **property, select **Choose an existing role**.
+* Under **Existing role**, choose the role you just created (**myLamdaRedshiftRole**). 
+
+![](https://cloud.githubusercontent.com/assets/4821360/19216888/4c3722c4-8e01-11e6-8de4-2586e7f3cd01.png)
 
