@@ -26,9 +26,9 @@ Open **redshiftmonitor.js** with a text and/or code editor and modify the follow
 
 * **user**: A valid username with permissions to connect to the server and database
 * **database**: The database to connect to. For Redshift, this will be the database which contains tables you wish to check for skew / distribution values. You must include a database name for this value, even if you don’t care about looking at database-specific characteristics. Keep the database property ‘redshift-data’ for pgConfig.
-* password: The password for “user”.  Yeah, in plain text. Sorry. We’ll use AWS’s KMS to encrypt this value in a future build. But not yet.
-* **Port**: The port your instance listens on
-* **Host**: DNS hostname of your instance
+* **password**: The password for “user”.  Yeah, in plain text. Sorry. We’ll use AWS’s KMS to encrypt this value in a future build. But not yet.
+* **port**: The port your instance listens on
+* **host**: DNS hostname of your instance
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19211790/99b28f28-8d77-11e6-92e4-e7e9de9f460c.png)
 
