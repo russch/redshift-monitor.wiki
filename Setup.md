@@ -14,7 +14,7 @@ Connect to the **redshift-database**, and execute the **create-table.sql** scrip
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19211735/63ff7996-8d76-11e6-953c-49072cfb4eb9.png)
 
-Note that this script assigns ownership of the **sequence **and **table **to a user who will not exist in your Postgres instance. Before running the script, _plug in a different user_ for the GRANTs.
+Note that this script assigns ownership of the **sequence** and **table** to a user who will not exist in your Postgres instance. Before running the script, _plug in a different user_ for the GRANTs.
 
 ## Modify connection properties for your databases
 
