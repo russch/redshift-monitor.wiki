@@ -45,7 +45,7 @@ By default, redshift-monitor delivers basic information in the CloudWatch logs:
 
 Setting showDebug to true will toggle to a very verbose log which can be useful for troubleshooting purposes. 
 
-### hourToCollectLAstSevenDaysMetrics
+### hourToCollectLastSevenDaysMetrics
 
 Some of the queries in “our collection” don’t need and/or shouldn’t be fired every hour. Use **hourstoCollectLastSevenDaysMetrics** to set the hour (in GMT) which they will. Keep in mind that Lambda uses GMT vs. whatever time zone you happen to live in. If this function is executed _at the console_ in Singapore (GMT + 8) with a hourstoCollectLastSevenDaysMetrics value of 12, the “7 day” queries will fire once during the hour of 12p (4a GMT). In Lambda, the queries will fire during the hour of 4a, local Singapore time. 
 
@@ -53,7 +53,7 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 ## Create a Lambda Function and Cloud Watch Trigger to Execute it
 
-First, create an IAM role which will allow your function to execute:
+### First, create an IAM role which will allow your function to execute:
 * Login to the AWS console and  go to **IAM service**.
 * In the left-hand navigation list, click **Roles**. 
 * Click C**reate New Role**.
@@ -62,3 +62,21 @@ First, create an IAM role which will allow your function to execute:
 * Scroll and/or Filter down to the **AWSLambdaVPCAccessExecutionRole**. Select it. 
 * Click **Next Step**, and then **Create Role**. 
 
+### Create the function
+
+Login to the AWS console. Select the Lambda Service.
+If you’ve never created a Lambda function before, you’ll be presented with a welcome screen. Click **Get Started Now**.
+Click **Create a Lambda Function**.
+Underneath the list of “blueprints”, click **Skip**.
+On the Configure Triggers page, click inside the “dotted square”, then select **CloudWatch Events – Schedule**.
+You’ll be presented with an empty rule. Fill the following properties in as follows:
+
+![](https://cloud.githubusercontent.com/assets/4821360/19216873/8ed006a6-8e00-11e6-9626-820a227f3fcc.png)
+
+**Rule name**: Hourly
+**Rule Description**: Something appropriate, like “Execute Every Hour”
+**Schedule Expression**: rate (1 hour)
+**Enable Trigger**: checked
+
+
+![](https://cloud.githubusercontent.com/assets/4821360/19216877/acf9ba32-8e00-11e6-876b-cf7b5137da2f.png)
