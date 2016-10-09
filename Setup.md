@@ -112,6 +112,27 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216942/c7a4eba6-8e03-11e6-8884-4153b8a996ae.png)
 
-* Click Save and Test. You will likely see something like the following after a few moments:
+* Click **Save and Test**. You will likely see something like the following after a few moments:
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216941/c77a0260-8e03-11e6-8fe3-a4606b770e69.png)
+
+**Note:** For reasons unknown, it’s not _completely_ unusual for there to be a connection error against PostgreSQL the first time you test. Wait a minute or so, then just try testing again. Should work unless you're dealing with a "real" problem.
+
+## Where are my logs?
+
+Over here: 
+
+* Login to the AWS console. Select the** Lambda Service**.
+* In the **Function List**, click on the name of your Function.
+* Click the **Monitoring** tab.
+* On the right, click **View logs in CloudWatch**. 
+* You will see a history of log streams, one for each Lambda Function execution. Open one: 
+
+![](https://cloud.githubusercontent.com/assets/4821360/19216968/a42bca9a-8e04-11e6-84b1-fa17b4f09b73.png)
+
+* Choosing the Text radio button will allow you to semi-easily copy/paste text…
+
+## Other Stuff: 
+
+Note that the Lambda-ready function is in a file called redshiftmonitor.js. A second file named redshift-monitor.js (note the “-“) and associated package.json file can be used on your desktop if you like to play with Node. Do a standard NPM install to pull down the packages necessary for the code to run on your desktop. 
+
