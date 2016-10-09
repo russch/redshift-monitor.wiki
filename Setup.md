@@ -81,13 +81,18 @@ You’ll be presented with an empty rule. Fill the following properties in as fo
 
 **Enable Trigger**: checked
 
+
+![](https://cloud.githubusercontent.com/assets/4821360/19216877/acf9ba32-8e00-11e6-876b-cf7b5137da2f.png)
+
 Click **Next**. 
 In the **Configure Function** screen, fill in the following properties: 
 
 **Name**: myRedshiftFunction (or some other pithy descriptor)
+
 **Description (Optional)**: Knock yourself out. Describe something
+
 **Runtime**: Node.js 4.3
+
 **Code entry type**: Upload a Zip file
 
-
-![](https://cloud.githubusercontent.com/assets/4821360/19216877/acf9ba32-8e00-11e6-876b-cf7b5137da2f.png)
+![](https://cloud.githubusercontent.com/assets/4821360/19216889/4c61ab3e-8e01-11e6-9ec2-8f4178d4995d.png)
