@@ -99,10 +99,19 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 ![](https://cloud.githubusercontent.com/assets/4821360/19216889/4c61ab3e-8e01-11e6-9ec2-8f4178d4995d.png)
 
 * Click the **Upload** button associated with Function Package and select the **redshiftmonitor.zip** file you recently modified. 
-* Enter (exactly)**redshiftmonitor.myHandler** in the **Handler** text box. 
+* Enter (exactly) **redshiftmonitor.myHandler** in the **Handler** text box. 
 * In the **Role** property, select **Choose an existing role**.
 * Under **Existing role**, choose the role you just created (**myLamdaRedshiftRole**). 
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216888/4c3722c4-8e01-11e6-8de4-2586e7f3cd01.png)
 
 * Under **Advanced Settings**, change the **Timeout** value. There is no “right” value as the correct one depends on how quickly your Redshift cluster can answer the questions the Lambda function will ask. At **1 min, 30 sec** (a very long timeout period for Lambda), I still saw a timeout every few days while driving 95%+ CPU load on my test cluster. You will need to experiment. If your function times out, you will "lose" data for the period in question as we do not retry.  If you know how to leverage WLM user & query groups, consider using a Redshift login which causes the queries to be executed on the super-user queue, so less waiting would be required. 
+
+* Click **Next**, and then **Create Function**. 
+* If you wish, click the **Test** button. The function currently takes no input parameters, so a template like this will work fine: 
+
+![](https://cloud.githubusercontent.com/assets/4821360/19216942/c7a4eba6-8e03-11e6-8884-4153b8a996ae.png)
+
+* Click Save and Test. You will likely see something like the following after a few moments:
+
+![](https://cloud.githubusercontent.com/assets/4821360/19216941/c77a0260-8e03-11e6-8fe3-a4606b770e69.png)
