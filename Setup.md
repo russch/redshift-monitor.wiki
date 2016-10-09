@@ -98,7 +98,7 @@ In the **Configure Function** screen, fill in the following properties:
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216889/4c61ab3e-8e01-11e6-9ec2-8f4178d4995d.png)
 
-Click the **Upload **button associated with Function Package and select the **redshiftmonitor.zi**p file you recently modified. 
-Enter (exactly) **redshiftmonitor.myHandler** in the **Handler **text box. 
+Click the **Upload **button associated with Function Package and select the **redshiftmonitor.zip** file you recently modified.
+Enter (exactly) **redshiftmonitor.myHandler** in the **Handler **text box.
 In the Role property, choose Choose an existing role.
 Under **Existing role**, select the role you just created (**myLamdaRedshiftRole**). 
