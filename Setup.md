@@ -64,12 +64,12 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 ### Create the function
 
-Login to the AWS console. Select the Lambda Service.
-If you’ve never created a Lambda function before, you’ll be presented with a welcome screen. Click **Get Started Now**.
-Click **Create a Lambda Function**.
-Underneath the list of “blueprints”, click **Skip**.
-On the Configure Triggers page, click inside the “dotted square”, then select **CloudWatch Events – Schedule**.
-You’ll be presented with an empty rule. Fill the following properties in as follows:
+* Login to the AWS console. Select the Lambda Service.
+* If you’ve never created a Lambda function before, you’ll be presented with a welcome screen. Click **Get Started Now**.
+* Click **Create a Lambda Function**.
+* Underneath the list of “blueprints”, click **Skip**.
+* On the Configure Triggers page, click inside the “dotted square”, then select **CloudWatch Events – Schedule**.
+* You’ll be presented with an empty rule. Fill the following properties in as follows:
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216873/8ed006a6-8e00-11e6-9626-820a227f3fcc.png)
 
@@ -98,8 +98,8 @@ In the **Configure Function** screen, fill in the following properties:
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216889/4c61ab3e-8e01-11e6-9ec2-8f4178d4995d.png)
 
-Click the Upload button associated with Function Package and select the redshiftmonitor.zip file you recently modified. 
-Enter (exactly) redshiftmonitor.myHandler in the Handler text box. 
-In the Role property, choose Choose an existing role.
-Under Existing role, select the role you just created (myLamdaRedshiftRole). 
+* Click the Upload button associated with Function Package and select the redshiftmonitor.zip file you recently modified. 
+* Enter (exactly) redshiftmonitor.myHandler in the Handler text box. 
+* In the Role property, choose Choose an existing role.
+* Under Existing role, select the role you just created (myLamdaRedshiftRole). 
 
