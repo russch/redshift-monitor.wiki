@@ -74,9 +74,13 @@ You’ll be presented with an empty rule. Fill the following properties in as fo
 ![](https://cloud.githubusercontent.com/assets/4821360/19216873/8ed006a6-8e00-11e6-9626-820a227f3fcc.png)
 
 **Rule name**: Hourly
+
 **Rule Description**: Something appropriate, like “Execute Every Hour”
+
 **Schedule Expression**: rate (1 hour)
+
 **Enable Trigger**: checked
+
 
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216877/acf9ba32-8e00-11e6-876b-cf7b5137da2f.png)
