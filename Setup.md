@@ -1,4 +1,4 @@
- # Welcome to the redshift-monitor wiki!
+In order to run redshift-monitor, you must create a repository to store Redshift metrics in, then edit, upload and configure an AWS Lambda function.
 
 ## Setup Database
 
