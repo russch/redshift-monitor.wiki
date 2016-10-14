@@ -3,7 +3,7 @@ Welcome to the redshift-monitor wiki!
 
 ## Section one
 
-Documents the fields in the redshift-monitor workbook's data source. Explains that they are organized into metric-specific folders for easier consumption. Points out that each field is self-documenting via the Tableau **comments** feature. When in doubt, hover over the field in data pane and read the comments.
+Documents the fields in the redshift-monitor workbook's data source. Explains that they are organized into metric-specific folders for easier consumption. Points out that each field is self-documenting via the Tableau **comments** feature. When in doubt, hover over the field in Desktop Data Pane and read the comments.
 
 ## Section two
 
