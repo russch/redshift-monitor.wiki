@@ -15,6 +15,12 @@ A brief overview of each out-of-the-box viz in the workbook and why you should u
 
 This section includes references to important AWS Redshift performance-tuning information that a newbie should be familiar with. Many of the metrics and vizzes in this project were created based on this must-know material. It will also point to the Tableau-Redshift whitepaper on tableau.com
 
+What next? 
+
+AWS has created a substantial body of knowledge that you can leverage to be successful. We consider the list below "must-read" material: 
+
+[Top 10 Performance Tuning Techniques for Amazon Redshift](https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-techniques-for-amazon-redshift/)
+
 
 
 
