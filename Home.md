@@ -17,9 +17,15 @@ This section includes references to important AWS Redshift performance-tuning in
 
 What next? 
 
-AWS has created a substantial body of knowledge that you can leverage to be successful. We consider the list below "must-read" material: 
+Tableau and AWS have created a substantial body of knowledge that you can leverage to be successful. We consider the list below "must-read" material: 
 
+[(White Paper) Tuning your Amazon Redshift and Tableau Software Deployment for Better Performance](https://www.tableau.com/learn/whitepapers/tuning-your-amazon-redshift-and-tableau-software-deployment-better-performance)
 [Top 10 Performance Tuning Techniques for Amazon Redshift](https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-techniques-for-amazon-redshift/)
+[AWS Redshift Developer Guide: Tuning Query Performance](http://docs.aws.amazon.com/redshift/latest/dg/c-optimizing-query-performance.html)
+[AWS Redshift Developer Guide: Tutorial - Tuning Table Design](http://docs.aws.amazon.com/redshift/latest/dg/tutorial-tuning-tables.html)
+[AWS Redshift Developer Guide: Tutorial - Configuring Workload Management (WLM) Queues to Improve Query Processing](http://docs.aws.amazon.com/redshift/latest/dg/tutorial-configuring-workload-management.html)
+
+
 
 
 
