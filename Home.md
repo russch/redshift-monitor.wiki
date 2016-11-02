@@ -17,7 +17,7 @@ When exploring the workbook, you will note:
 
 ![Metric by Time](https://cloud.githubusercontent.com/assets/4821360/19917851/ca7ea7c0-a101-11e6-89ea-71bfb4e4a1d1.png)
 
-In the viz above, you can monitor the number of performance alerts, queries, transactions, or ungranted locks by time. 
+In the viz above, you can monitor the count of performance alerts, queries, transactions, or ungranted locks by time. 
 
 ## Other Resources
 
