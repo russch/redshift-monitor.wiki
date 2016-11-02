@@ -27,6 +27,10 @@ The dashboard below tracks either average query time, max query time, or query c
 
 ![Metrics by queue](https://cloud.githubusercontent.com/assets/4821360/19918557/39c18fee-a107-11e6-8de9-64d88fbe28ac.png)
 
+The dashboard below displays the fifty longest running queries over the last 7 days as captured on EACH day of the month (therefore, there will likely be more than 50 entries). Note that if the query has been executed multiple times, you can see average and maximum execution time: 
+
+![Expensive Queries](https://cloud.githubusercontent.com/assets/4821360/19918683/566f6b74-a108-11e6-97f5-92ecbc846085.png)
+
 ## Other Resources
 
 Tableau and AWS have created a substantial body of knowledge that you can leverage to be successful. We consider the list below "must-read" material: 
