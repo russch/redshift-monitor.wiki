@@ -19,6 +19,10 @@ When exploring the workbook, you will note:
 
 In the viz above, you can monitor the count of performance alerts, queries, transactions, or ungranted locks by time. 
 
+A similar, yet simplified version of the previous dashboard monitors hourly average query execution time: 
+
+![Elapsed Query Execution Time by Hour](https://cloud.githubusercontent.com/assets/4821360/19918487/9ddc7f12-a106-11e6-9dbd-a37fafda28a8.png)
+
 ## Other Resources
 
 Tableau and AWS have created a substantial body of knowledge that you can leverage to be successful. We consider the list below "must-read" material: 
