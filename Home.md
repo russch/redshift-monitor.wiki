@@ -23,6 +23,12 @@ A similar, yet simplified version of the previous dashboard monitors hourly aver
 
 ![Elapsed Query Execution Time by Hour](https://cloud.githubusercontent.com/assets/4821360/19918487/9ddc7f12-a106-11e6-9dbd-a37fafda28a8.png)
 
+It's also important to understand whether your queries are queueing *in* your WLM queue. The viz below helps you with this: 
+
+[WLM Wait Time](https://cloud.githubusercontent.com/assets/4821360/19919057/3bab3cd4-a10b-11e6-86de-2ebbbf94b36b.png)
+
+As you can see, the "All Others - High RAM" queue is experiencing some wait time.
+
 The dashboard below tracks either average query time, max query time, or query count by time for multiple WLM queues. Note that average query execution time is lower on the "fast" queue. This dashboard must be hand-modified as you add (or subtract) query queues in Redshift. 
 
 ![Metrics by queue](https://cloud.githubusercontent.com/assets/4821360/19918557/39c18fee-a107-11e6-8de9-64d88fbe28ac.png)
