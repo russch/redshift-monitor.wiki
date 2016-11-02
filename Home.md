@@ -40,6 +40,11 @@ The dashboard below displays the fifty longest running queries over the last 7 d
 Skew is evil, and you want keep an eye out for it. Tables which have a distribution key **should** have a low Skew Ratio (below 15%? I'm not sure of the exact number) and Slice Population %. Tables distributed EVENly will have an 100% Slice Population. Tables with a dist style of ALL may NOT hit 100% Slice Population, but I think that's OK. 
 
 ![Skew is bad](https://cloud.githubusercontent.com/assets/4821360/19918990/d0bbfabc-a10a-11e6-9309-7fbc4b669412.png)
+
+Redshift is kind enough to alert you to performance problems, so shouldn't you pay attention? This viz makes the process easier, detailing the number and type of performance alerts Redshift throws: 
+
+[!Perf Alerts](https://cloud.githubusercontent.com/assets/4821360/19919057/3bab3cd4-a10b-11e6-86de-2ebbbf94b36b.png)
+
 ## Other Resources
 
 Tableau and AWS have created a substantial body of knowledge that you can leverage to be successful. We consider the list below "must-read" material: 
