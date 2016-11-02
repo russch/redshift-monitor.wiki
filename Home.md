@@ -43,7 +43,12 @@ Skew is evil, and you want keep an eye out for it. Tables which have a distribut
 
 Redshift is kind enough to alert you to performance problems, so shouldn't you pay attention? This viz makes the process easier, detailing the number and type of performance alerts Redshift throws: 
 
-[!Perf Alerts](https://cloud.githubusercontent.com/assets/4821360/19919057/3bab3cd4-a10b-11e6-86de-2ebbbf94b36b.png)
+![Perf Alerts](https://cloud.githubusercontent.com/assets/4821360/19919057/3bab3cd4-a10b-11e6-86de-2ebbbf94b36b.png)
+
+Queries which spill to disk may negatively impact performance. Track those puppies with the following viz:
+
+![SpillToDisk](https://cloud.githubusercontent.com/assets/4821360/19919244/6a8a52d2-a10c-11e6-8346-5ee55b62879a.png)
+
 
 ## Other Resources
 
