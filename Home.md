@@ -12,7 +12,8 @@ Documents the fields in the redshift-monitor workbook's data source. Explains th
 When exploring the workbook, you will note: 
 
 * The sample data it contains is limited, and not real-world
-* In some cases, a dashboard will be designed to highlight specific configuration details of the cluster. For example, there are two WLM queues defined in the sample cluster that was used. If you do not use WLM queues, you may wish to ignore the associated samples. If you have more than two WLM queues, you will need to modify the dashboard to accommodate them.  
+* The sample data contains wild variations in query execution time as the test cluster was resized on a regular basis. There will be days when everything is "slow", days when everything is "fast", and days when nothing happens at all. Don't worry, you're not crazy.
+* In some cases, a dashboard will be designed to highlight specific configuration details of the cluster. For example, there are two WLM queues defined in the sample cluster that was used for data collection. If you do not use WLM queues, you may wish to ignore the associated samples. If you have more than two WLM queues, you will need to modify the dashboard(s) to accommodate them.  
 
 A brief overview of each out-of-the-box viz in the workbook and why you should use it. Mentions that each viz has a Caption which explains it's purpose. You can turn this caption off if you wish.
 
