@@ -12,7 +12,7 @@ Documents the fields in the redshift-monitor workbook's data source. Explains th
 When exploring the workbook, you will note: 
 
 * The sample data it contains is limited, and not real-world
-* The sample data contains wild variations in query execution time as the test cluster was resized on a regular basis. There will be days when everything is "slow", days when everything is "fast", and days when nothing happens at all. Don't worry, you're not crazy.
+* The sample data contains wild variations in query execution counts and elapsed time as the test cluster was resized on a regular basis. There will be days when everything is "slow", days when everything is "fast", and days when nothing happens at all. Don't worry, you're not crazy.
 * In some cases, a dashboard will be designed to highlight specific configuration details of the cluster. For example, there are two WLM queues defined in the sample cluster that was used for data collection. If you do not use WLM queues, you may wish to ignore the associated samples. If you have more than two WLM queues, you will need to modify the dashboard(s) to accommodate them.  
 
 ![Metric by Time](https://cloud.githubusercontent.com/assets/4821360/19917851/ca7ea7c0-a101-11e6-89ea-71bfb4e4a1d1.png)
