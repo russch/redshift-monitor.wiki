@@ -61,7 +61,7 @@ Use this information to make sure you have proper sort keys and distribution sty
 
 Each measure and dimension is self-documenting. Just hover over the measure or dimension to see what it does: 
 
-<img width="225" alt="Self-documenting" src="https://cloud.githubusercontent.com/assets/4821360/19924211/ee7f7b80-a125-11e6-90e9-9ac35da3911d.png">
+<img width="300" alt="Self-documenting" src="https://cloud.githubusercontent.com/assets/4821360/19924211/ee7f7b80-a125-11e6-90e9-9ac35da3911d.png">
 
 Both measures and dimensions are grouped into specific folders by function. In the screenshot below, several folders appear in _both_ the Measures and Dimensions pane. This is normal, as you may need related dimension and measures to interrogate certain types of Redshift performance information.  
 
