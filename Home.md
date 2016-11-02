@@ -3,7 +3,7 @@
 
 ## Section one
 
-Documents the fields in the redshift-monitor workbook's data source. Explains that they are organized into metric-specific folders for easier consumption. Points out that each field is self-documenting via the Tableau **comments** feature. When in doubt, hover over the field in Desktop Data Pane and read the comments.
+Describes in a bit more depth how metric capture works and how a user could modify the Lambda function. Encourages the user to read the source code. 
 
 ## About the sample workbook
 
