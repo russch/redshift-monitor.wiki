@@ -11,11 +11,7 @@ Framing the workbook as a "toolkit" or "template" that you probably want to modi
 
 A brief overview of each out-of-the-box viz in the workbook and why you should use it. Mentions that each viz has a Caption which explains it's purpose. You can turn this caption off if you wish.
 
-## Section three
-
-This section includes references to important AWS Redshift performance-tuning information that a newbie should be familiar with. Many of the metrics and vizzes in this project were created based on this must-know material. It will also point to the Tableau-Redshift whitepaper on tableau.com
-
-What next? 
+## Other Resources
 
 Tableau and AWS have created a substantial body of knowledge that you can leverage to be successful. We consider the list below "must-read" material: 
 
