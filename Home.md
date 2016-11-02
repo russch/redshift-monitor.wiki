@@ -1,13 +1,18 @@
-Welcome to the redshift-monitor wiki!
-# What will this page cover?
+#Welcome to the redshift-monitor wiki!
+
 
 ## Section one
 
 Documents the fields in the redshift-monitor workbook's data source. Explains that they are organized into metric-specific folders for easier consumption. Points out that each field is self-documenting via the Tableau **comments** feature. When in doubt, hover over the field in Desktop Data Pane and read the comments.
 
-## Section two
+## About the sample workbook
 
-Framing the workbook as a "toolkit" or "template" that you probably want to modify and make your own rather than simply run "as-is". It is more valuable when you make it your own. Please fork and add your own awesome examples!
+<Insert name here> is a sample workbook which demonstrates how you _might_ consume the data you have stored. It is not designed to be all things to all people, however. The visualizations found in the workbook are part of a story, and you may or may not find the story format useful on day-to-day basis. You should modify and make this sample your own vs. attempting to use as-is.
+
+When exploring the workbook, you will note: 
+
+* The sample data it contains is limited, and not real-world
+* In some cases, a dashboard will be designed to highlight specific configuration details of the cluster. For example, there are two WLM queues defined in the sample cluster that was used. If you do not use WLM queues, you may wish to ignore the associated samples. If you have more than two WLM queues, you will need to modify the dashboard to accommodate them.  
 
 A brief overview of each out-of-the-box viz in the workbook and why you should use it. Mentions that each viz has a Caption which explains it's purpose. You can turn this caption off if you wish.
 
