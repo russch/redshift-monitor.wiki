@@ -55,6 +55,13 @@ Use this information to make sure you have proper sort keys and distribution sty
 
 ![Filters](https://cloud.githubusercontent.com/assets/4821360/19919352/263db33e-a10d-11e6-8e2a-dc7ba1e99cda.png)
 
+##About the Sample Data Source
+
+**name goes here** includes a data source which maps directly to the redshift-data database you created on RDS. Both measures and dimensions are grouped into specific folders by function: 
+
+![Data Pane](https://cloud.githubusercontent.com/assets/4821360/19923868/66baccc8-a124-11e6-9aab-b36f51c95351.png)
+
+
 
 ## Other Resources
 
