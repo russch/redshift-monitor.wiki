@@ -71,11 +71,15 @@ Data is generally grouped in one of three ways:
 
 **Current**: A moment-in-time reading of a metric. These metrics and associated dimensions occasionally have their place in an analysis, but aren't overly useful. 
 
-**Last Hour**: These metrics are captured (by default) once an hour. They aggregate (count, average, min, or max) the metric across the hour in question. Example: 
+**Last Hour**: These metrics are captured (by default) once an hour (24 times each day). They aggregate (count, average, min, or max) the metric across the hour in question. Example: 
 
 <img width="357" alt="screen shot 2016-11-02 at 6 07 40 pm" src="https://cloud.githubusercontent.com/assets/4821360/19924542/58a41f24-a127-11e6-9a1a-1d8a39a7e3bc.png">
 
 _The Last Hour Queries Spilled to Disk Count_ measure counts the number of queries which spilled to disk over the past 60 minutes. _The Last Hour Queries Spilled to Disk Count by Queue_ does the same thing, but is modified by WLM queue. In order to use "by Queue" measures, you should also leverage the _WLM Queue ID_ dimension.
+
+**Last Seven Days**: "Last Seven Days" metrics capture and aggregate interesting information going back 7 days from the moment the information is collected. By default, the redshift-monitor collects these values once a day. 
+
+NOTE: When in doubt, check out the source code: you'll be able to see very clearly that each of the fields above is associated with a query fired against Redshift. You'll also be able to see how often each query is executed. 
 
 ## Other Resources
 
