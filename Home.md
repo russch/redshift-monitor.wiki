@@ -63,7 +63,7 @@ Each measure and dimension is self-documenting. Just hover over the measure or d
 
 <img width="225" alt="Self-documenting" src="https://cloud.githubusercontent.com/assets/4821360/19924211/ee7f7b80-a125-11e6-90e9-9ac35da3911d.png">
 
-Both measures and dimensions are grouped into specific folders by function: 
+Both measures and dimensions are grouped into specific folders by function. In the screenshot below, several folders appear in _both_ the Measures and Dimensions pane. This is normal, as you may need related dimension and measures to interrogate certain types of Redshift performance information.  
 
 <img width="300" alt="Data Pane" src="https://cloud.githubusercontent.com/assets/4821360/19923868/66baccc8-a124-11e6-9aab-b36f51c95351.png">
 
@@ -71,11 +71,11 @@ Data is generally grouped in one of three ways:
 
 **Current**: A moment-in-time reading of a metric. These metrics and associated dimensions occasionally have their place in an analysis, but aren't overly useful. 
 
-**Last Hour**: These metrics are captured (by default) once an hour. They aggregate (average, min, or max) the metric across the hour in question. Example: 
+**Last Hour**: These metrics are captured (by default) once an hour. They aggregate (count, average, min, or max) the metric across the hour in question. Example: 
 
 <img width="357" alt="screen shot 2016-11-02 at 6 07 40 pm" src="https://cloud.githubusercontent.com/assets/4821360/19924542/58a41f24-a127-11e6-9a1a-1d8a39a7e3bc.png">
 
-
+_The Last Hour Queries Spilled to Disk Count_ measure counts the number of queries which spilled to disk over the past 60 minutes. _The Last Hour Queries Spilled to Disk Count by Queue_ does the same thing, but is modified by WLM queue. In order to use "by Queue" measures, you should also leverage the _WLM Queue ID_ dimension.
 
 ## Other Resources
 
