@@ -59,11 +59,11 @@ Use this information to make sure you have proper sort keys and distribution sty
 
 **name goes here** includes a data source which maps directly to the redshift-data database you created on RDS. Both measures and dimensions are grouped into specific folders by function: 
 
-![Data Pane](https://cloud.githubusercontent.com/assets/4821360/19923868/66baccc8-a124-11e6-9aab-b36f51c95351.png width=100)
+<img width="225" alt="Data Pane" src="https://cloud.githubusercontent.com/assets/4821360/19923868/66baccc8-a124-11e6-9aab-b36f51c95351.png">
 
 Each measure and dimension is self-documenting. Just hover over the measure or dimension to see what it does: 
 
-<img width="150" alt="screen shot 2016-11-02 at 5 33 02 pm" src="https://cloud.githubusercontent.com/assets/4821360/19924211/ee7f7b80-a125-11e6-90e9-9ac35da3911d.png">
+<img width="225" alt="Docmenting" src="https://cloud.githubusercontent.com/assets/4821360/19924211/ee7f7b80-a125-11e6-90e9-9ac35da3911d.png">
 
 Data is generally grouped in one of three ways: 
 
