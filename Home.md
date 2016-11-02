@@ -57,13 +57,15 @@ Use this information to make sure you have proper sort keys and distribution sty
 
 ##About the Sample Data Source
 
-**name goes here** includes a data source which maps directly to the redshift-data database you created on RDS. Both measures and dimensions are grouped into specific folders by function: 
-
-<img width="300" alt="Data Pane" src="https://cloud.githubusercontent.com/assets/4821360/19923868/66baccc8-a124-11e6-9aab-b36f51c95351.png">
+**name goes here** includes a data source which maps directly to the redshift-data database you created on RDS. 
 
 Each measure and dimension is self-documenting. Just hover over the measure or dimension to see what it does: 
 
 <img width="225" alt="Self-documenting" src="https://cloud.githubusercontent.com/assets/4821360/19924211/ee7f7b80-a125-11e6-90e9-9ac35da3911d.png">
+
+Both measures and dimensions are grouped into specific folders by function: 
+
+<img width="300" alt="Data Pane" src="https://cloud.githubusercontent.com/assets/4821360/19923868/66baccc8-a124-11e6-9aab-b36f51c95351.png">
 
 Data is generally grouped in one of three ways: 
 
@@ -71,7 +73,7 @@ Data is generally grouped in one of three ways:
 
 **Last Hour**: These metrics are captured (by default) once an hour. They aggregate (average, min, or max) the metric across the hour in question. Example: 
 
-
+<img width="357" alt="screen shot 2016-11-02 at 6 07 40 pm" src="https://cloud.githubusercontent.com/assets/4821360/19924542/58a41f24-a127-11e6-9a1a-1d8a39a7e3bc.png">
 
 
 
