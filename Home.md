@@ -49,6 +49,12 @@ Queries which spill to disk may negatively impact performance. Track those puppi
 
 ![SpillToDisk](https://cloud.githubusercontent.com/assets/4821360/19919244/6a8a52d2-a10c-11e6-8346-5ee55b62879a.png)
 
+In the viz below, you can see how your users are filtering their queries. The dashboard allows you to see a count of how many times each filter was used OR the amount of time it took to apply the filter itself. The data is organized on a per-database-table basis. 
+
+Use this information to make sure you have proper sort keys and distribution style in place based on where the "filter action" is: 
+
+![Filters](https://cloud.githubusercontent.com/assets/4821360/19919352/263db33e-a10d-11e6-8e2a-dc7ba1e99cda.png)
+
 
 ## Other Resources
 
