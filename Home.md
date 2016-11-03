@@ -7,7 +7,7 @@ Describes in a bit more depth how metric capture works and how a user could modi
 
 ## About the sample workbook
 
-**Name goes here** is a sample workbook which demonstrates how you _might_ consume the data you have stored. It is not designed to be all things to all people, however. The visualizations found in the workbook are part of a story, and you may or may not find the story format useful on day-to-day basis. You should modify and make this sample your own vs. attempting to use as-is.
+**Name goes here** is a sample workbook which demonstrates how you _might_ consume the data you have stored. It is not designed to be all things to all people, however. The visualizations found in the workbook are part of a story, and you may or may not find the story format useful on a day-to-day basis. You should modify and make this sample your own vs. attempting to use as-is.
 
 When exploring the workbook, you will note: 
 
