@@ -9,11 +9,12 @@
 * Permanently stores these metrics in an RDS PostgreSQL instance
 * Includes a sample Tableau workbook which allows you to explore and visualize metrics
 
-Metrics are captured via individual queries executed by the Lambda function. These queries focus on performance measures identified by the Redshift team as "important to performance" throughout their documentation, blog posts, and presentations on Redshift performance.
+Metrics are captured via individual queries executed by the Lambda function. Some metics are captured hourly, some daily. You can modify frequency of data capture by modifying the Lambda function's schedule and/or the source code itself. 
+
+The queries in question focus on performance measures identified by the Redshift team as "important to performance" throughout their documentation, blog posts, and presentations on Redshift performance.
 
 You may (and hopefully will) modify the source code of the function and add additional queries. You will also need to manually update the design of the RDS table to accommodate new metrics. 
  
-
 ## About the sample workbook
 
 **Name goes here** is a sample workbook which demonstrates how you _might_ consume the data you have stored. It is not designed to be all things to all people, however. The visualizations found in the workbook are part of a story, and you may or may not find the story format useful on a day-to-day basis. You should modify and make this sample your own vs. attempting to use as-is.
