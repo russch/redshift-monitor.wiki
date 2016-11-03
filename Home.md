@@ -25,7 +25,7 @@ A similar, yet simplified version of the previous dashboard monitors hourly aver
 
 It's also important to understand whether your queries are queueing *in* your WLM queue. The viz below helps you with this: 
 
-[WLM Wait Time](https://cloud.githubusercontent.com/assets/4821360/19919057/3bab3cd4-a10b-11e6-86de-2ebbbf94b36b.png)
+![WLM Wait Time](https://cloud.githubusercontent.com/assets/4821360/19919057/3bab3cd4-a10b-11e6-86de-2ebbbf94b36b.png)
 
 As you can see, the "All Others - High RAM" queue is experiencing some wait time.
 
