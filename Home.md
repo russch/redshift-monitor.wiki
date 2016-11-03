@@ -1,9 +1,18 @@
 #Welcome to the redshift-monitor wiki!
 
 
-## Section one
+## Overview
 
-Describes in a bit more depth how metric capture works and how a user could modify the Lambda function. Encourages the user to read the source code. 
+**Name goes here** is simple project which: 
+
+* Uses an AWS Lambda function to gather key performance metrics from your Redshift cluster on a regular basis
+* Permanently stores these metrics in an RDS PostgreSQL instance
+* Includes a sample Tableau workbook which allows you to explore and visualize metrics
+
+Metrics are captured via individual queries executed by the Lambda function. These queries focus on performance measures identified by the Redshift team as "important to performance" throughout their documentation, blog posts, and presentations on Redshift performance.
+
+You may (and hopefully will) modify the source code of the function and add additional queries. You will also need to manually update the design of the RDS table to accommodate new metrics. 
+ 
 
 ## About the sample workbook
 
