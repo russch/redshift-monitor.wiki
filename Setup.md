@@ -116,7 +116,12 @@ Some of the queries in “our collection” don’t need and/or shouldn’t be f
 
 ![](https://cloud.githubusercontent.com/assets/4821360/19216941/c77a0260-8e03-11e6-8fe3-a4606b770e69.png)
 
-**Note:** For reasons unknown, it’s not _completely_ unusual for there to be a connection error against PostgreSQL the first time you test. Wait a minute or so, then just try testing again. Should work unless you're dealing with a "real" problem.
+**Note:** For reasons unknown, it’s not _completely_ unusual for there to be a connection error against PostgreSQL the first time you test. Wait a minute or so, then just try testing again. Should work unless you're dealing with a "real" problem.\
+
+
+## Where is the sample workbook?
+
+[It's here.](https://github.com/tableau/redshift-monitor/releases)
 
 ## Where are my logs?
 
